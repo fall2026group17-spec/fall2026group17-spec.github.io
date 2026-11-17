@@ -1,0 +1,65 @@
+@import url("base.css");
+
+:root {
+  --paper: #e8e0c0;
+  --blue: #362222;
+  --ink: #251e1b;
+  --line: #a59a7f;
+}
+body, .bar { background: var(--paper); }
+.bar { border-bottom: 2px solid var(--ink); }
+.brand { font-family: Georgia, serif; font-size: 1.2rem; }
+.stage {
+  background: radial-gradient(#62503730 1px, transparent 1px) 0 0 / 7px 7px, var(--paper);
+}
+.intro { min-height: 116svh; }
+.stage { height: calc(100svh - var(--header)); }
+.stage .label, .stage-footer, .label { font-family: "Courier New", monospace; }
+.opening { inset-block-start: 36%; }
+.scroll-instruction {
+  position: absolute;
+  bottom: 72px;
+  left: 5vw;
+  margin: 0;
+  font: 700 .9rem "Courier New", monospace;
+}
+h1 {
+  font-family: Georgia, serif;
+  font-size: min(15vw, 21svh, 15rem);
+  text-shadow: 3px 0 #ff006e, -3px 0 #00b69a;
+}
+h2, .chapters h3 { font-family: Georgia, serif; }
+.manual { padding-top: 2rem; }
+aside {
+  background: #ede4cf;
+  padding: 20px;
+  transform: rotate(-2deg);
+  box-shadow: 4px 4px 0 #8d795e;
+}
+#files .files {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+#files .files li {
+  background: #ede4cf;
+  border: 1px solid var(--line);
+  box-shadow: 3px 3px 0 #8d795e;
+}
+#files .files a {
+  flex-direction: column;
+  padding: 12px;
+}
+#files .files a:hover, #files .files a:focus-visible { background: #e0cca2; }
+#files small { font-family: "Courier New", monospace; }
+#files :is(h3, ul) { margin-top: 12px; }
+#a3 { scroll-margin-top: calc(var(--header) + 24px); }
+@media (max-width: 650px) {
+  .stage { min-height: 210px; }
+  .stage-footer { align-items: baseline; }
+  #files .files a { padding: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro { min-height: 0; }
+  .stage { height: 33svh; }
+}
