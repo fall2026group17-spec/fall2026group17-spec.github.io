@@ -1,5 +1,6 @@
 <h1>We Can Fly</h1>
 <p class="subtitle">CISC 322/326 Software Architecture · Fall 2026 · Group 17</p>
+<p><a href="https://fall2026group17-spec.github.io/"><strong>Visit the project website</strong></a></p>
 
 <h2>Course Team</h2>
 <p><strong>Instructor:</strong> Bram Adams<br>
@@ -25,7 +26,11 @@
 </ul>
 
 <h3>A2: Concrete Architecture</h3>
-<p class="muted">Not yet available</p>
+<ul>
+  <li><a href="deliverables/A2/A2_Concrete_Architecture_Report.pdf">Concrete Architecture Report (PDF)</a></li>
+  <li><a href="deliverables/A2/A2_Concrete_Architecture_Slides.pptx">Presentation Slides (PowerPoint)</a></li>
+  <li><a href="https://youtu.be/qX4BZEkwcV8">Recorded Presentation Video</a></li>
+</ul>
 
 <h3>A3: Architectural Enhancement</h3>
 <p class="muted">Not yet available</p>
@@ -39,5 +44,3 @@
 
 <h3>Related Terminal Projects</h3>
 <p><a href="https://ghostty.org/">Ghostty</a> · <a href="https://sw.kovidgoyal.net/kitty/">Kitty</a></p>
-
-<p class="last-updated">Last updated: October 15, 2026</p>
