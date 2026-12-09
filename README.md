@@ -33,7 +33,11 @@
 </ul>
 
 <h3>A3: Architectural Enhancement</h3>
-<p class="muted">Not yet available</p>
+<ul>
+  <li><a href="deliverables/A3/A3_Architectural_Enhancement_Report.pdf">Architectural Enhancement Report (PDF)</a></li>
+  <li><a href="deliverables/A3/A3_Architectural_Enhancement_Slides.pptx">Presentation Slides (PowerPoint)</a></li>
+  <li><a href="https://youtu.be/cQifLH-JvU4">Recorded Presentation Video</a></li>
+</ul>
 
 <h2>WezTerm Resources</h2>
 <ul>
