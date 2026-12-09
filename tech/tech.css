@@ -190,16 +190,16 @@ small { color: #bcc7be; }
   background: linear-gradient(120deg, #16354a, var(--paper) 72%);
 }
 .assignment-pane[aria-labelledby="pane-a2"] {
-  --pane-accent: #ff9bcb;
-  background: linear-gradient(120deg, #42243e, var(--paper) 72%);
+  --pane-accent: #a9baff;
+  background: linear-gradient(120deg, #252f4a, var(--paper) 72%);
 }
 .assignment-pane.enhancement-pane {
-  --pane-accent: #b8acff;
+  --pane-accent: #c1b2ed;
   margin-top: 12px;
-  background: linear-gradient(120deg, #30294c, var(--paper) 72%);
+  background: linear-gradient(120deg, #302b46, var(--paper) 72%);
 }
-.file-index.is-a3 { border-left-color: #b8acff; }
-.file-index.is-a3 .file-index-code { color: #b8acff; }
+.file-index.is-a3 { border-left-color: #c1b2ed; }
+.file-index.is-a3 .file-index-code { color: #c1b2ed; }
 #files .assignment-pane h3 {
   position: relative;
   margin: 0;
@@ -223,8 +223,8 @@ small { color: #bcc7be; }
 #files .assignment-pane ul { margin: 0; padding: 12px; }
 .assignment-pane:focus-within { border-color: var(--blue); }
 .pane-divider { display: none; }
-.file-index.is-a2 { border-left-color: #ff9bcb; }
-.file-index.is-a2 .file-index-code { color: #ff9bcb; }
+.file-index.is-a2 { border-left-color: #a9baff; }
+.file-index.is-a2 .file-index-code { color: #a9baff; }
 @media (min-width: 601px) {
   .assignment-panes.is-split {
     grid-template-columns: minmax(0, var(--first-pane, 50%)) minmax(0, 1fr);
