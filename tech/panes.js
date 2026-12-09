@@ -37,9 +37,10 @@ dividerHandle.addEventListener('pointermove', event => {
   divider.dispatchEvent(new Event('input'));
 });
 
-assignmentPanes.querySelectorAll('.files a').forEach(link => {
+document.querySelectorAll('#files .assignment-pane .files a').forEach(link => {
   function setIndexColor() {
     fileIndex.classList.toggle('is-a2', link.closest('.assignment-pane').getAttribute('aria-labelledby') === 'pane-a2');
+    fileIndex.classList.toggle('is-a3', link.closest('.assignment-pane').getAttribute('aria-labelledby') === 'a3');
   }
   link.addEventListener('pointerenter', setIndexColor);
   link.addEventListener('focus', setIndexColor);

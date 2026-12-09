@@ -193,6 +193,13 @@ small { color: #bcc7be; }
   --pane-accent: #ff9bcb;
   background: linear-gradient(120deg, #42243e, var(--paper) 72%);
 }
+.assignment-pane.enhancement-pane {
+  --pane-accent: #b8acff;
+  margin-top: 12px;
+  background: linear-gradient(120deg, #30294c, var(--paper) 72%);
+}
+.file-index.is-a3 { border-left-color: #b8acff; }
+.file-index.is-a3 .file-index-code { color: #b8acff; }
 #files .assignment-pane h3 {
   position: relative;
   margin: 0;
